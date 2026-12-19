@@ -492,7 +492,7 @@ const RULES=[[/唱盤|黑膠|擴大機|音響櫃/,'hifi'],[/腳凳|腳踏|坐墩
   [/書桌|辦公桌|工作桌/,'desk'],[/茶几|邊几|小几/,'coffee'],[/桌/,'table'],[/沙發/,'sofa'],[/床/,'bed'],[/椅|凳/,'chair'],[/櫃|收納/,'cabinet'],
   [/燈/,'lamp'],[/植物|盆栽|樹|花/,'plant'],[/地毯|地墊/,'rug'],[/浴缸/,'tub'],[/馬桶/,'toilet'],[/洗手台|洗臉台|面盆/,'basin'],[/跑步機/,'treadmill'],[/魚缸|水族/,'tank']];
 const detect=n=>{for(const[re,k]of RULES)if(re.test(n))return k;return 'box'};
-const KEY='nine-grid-plan-v3';
+const KEY='nine-grid-plan-gh1';// GitHub 版用新的存檔位置：第一次打開是空的九宮格，之後的修改照常自動儲存
 const $=s=>document.querySelector(s);
 const wlay=$('#wlay'),inner=$('#inner'),rlay=$('#rlay'),hlay=$('#hlay'),tagsEl=$('#tags'),popsEl=$('#pops'),grid=$('#grid'),edges=$('#edges'),furnEl=$('#furn'),cover=$('#cover'),roomsEl=$('#rooms');
 const blank=()=>({nowall:[],pname:{},cell:4,cells:Array(9).fill(null),rsize:recSize(),roff:{},doors:[],halls:[],names:{c1:'遊戲室',c2:'視聽室'},furn:[],custom:[],hallW:null});
